@@ -1,5 +1,7 @@
 # Getting Started with Create React App
 
+link: [https://dkim2448.github.io/react_deploy_githubpages/](https://dkim2448.github.io/react_deploy_githubpages/)
+
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
 
 ## Available Scripts
